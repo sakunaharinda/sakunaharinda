@@ -1,8 +1,7 @@
 ### Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
-I am Sakuna, an undergrduate studying in Department of Electronic and Telecommunication Engineering, University of Moratuwa.
-
-I am intersted in Deep Learning, Machine Learning, Natural Language Processing, Computer Vision and Algorithmic Coding. I have some exposure to Robotics related applications too.
+I’m Sakuna — a Ph.D. candidate in Computer Science at the University of Auckland.
+I’m passionate about AI and intelligent systems, with a focus on Deep Learning, Machine Learning, Natural Language Processing, and Computer Vision. I also enjoy solving algorithmic problems and building practical applications that combine research with real-world impact.
 
 #### Connect with me:
 
