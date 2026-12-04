@@ -1,6 +1,6 @@
 ### Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
 
-I’m Sakuna — a Ph.D. candidate in Computer Science at the University of Auckland.
+I’m Sakuna — a Cybersecurity (Agentic AI) Research Fellow in Computer Science at the University of Auckland.
 I’m passionate about AI and intelligent systems, with a focus on Deep Learning, Machine Learning, Natural Language Processing, and Computer Vision. I also enjoy solving algorithmic problems and building practical applications that combine research with real-world impact.
 
 #### Connect with me:
@@ -20,7 +20,6 @@ I’m passionate about AI and intelligent systems, with a focus on Deep Learning
 [<img align="left" alt="Tensorflow" width="26px" src="https://raw.githubusercontent.com/valohai/ml-logos/master/tensorflow-tf.svg" />]()
 [<img align="left" alt="Keras" width="26px" src="https://raw.githubusercontent.com/valohai/ml-logos/master/keras.svg" />]()
 [<img align="left" alt="Pytorch" width="100px" src="https://raw.githubusercontent.com/valohai/ml-logos/master/pytorch.svg" />]()
-[<img align="left" alt="OpenCV" width="26px" src="https://github.com/opencv/opencv/blob/master/doc/opencv-logo2.png?raw=true" />]()
 [<img align="left" alt="ROS" width="80px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Ros_logo.svg/1280px-Ros_logo.svg.png" />]()
 [<img align="left" alt="MatLab" width="40px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/667px-Matlab_Logo.png" />]()
 [<img align="left" alt="Java" width="55px" src="https://cdn.freebiesupply.com/logos/thumbs/2x/java-logo.png" />]()
